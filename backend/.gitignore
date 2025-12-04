@@ -1,0 +1,6 @@
+# .env files for protection
+
+.env
+
+# dependecies 
+/node_modules
