@@ -23,13 +23,13 @@
     height: 700px;
 }
 
-.productdisplay-rigth{
+.productdisplay-right{
     margin: 0px 70px;
     display: flex;
     flex-direction: column;
 }
 
-.productdisplay-rigth h1{
+.productdisplay-right h1{
     color: rgb(37, 33, 33);
     font-size: 40px;
     font-weight: 700;
@@ -49,6 +49,11 @@
     gap: 30px;
     font-size: 24px;
     font-weight: 700;
+}
+
+.productdisplay-right-price-old{
+    color: #818181;
+    text-decoration: line-through;
 }
 
 .productdisplay-right-price-new{
@@ -75,7 +80,7 @@
     cursor: pointer;
 }
 
-.productdisplay-rigth button{
+.productdisplay-right button{
     padding: 20px 40px;
     width: 200px;
     font-size: 12px;

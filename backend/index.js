@@ -12,7 +12,9 @@ app.use(express.json());
 app.use(cors());
 
 //Connection with the database mongoDB
-mongoose.connect(process.env.MONGODB_URI);
+mongoose.connect(process.env.MONGODB_URI)
+.then(() => console.log("Connected to MongoDB"))
+.catch((err) => console.error("Failed to connect to MongoDB", err));
 
 
 //API Creation

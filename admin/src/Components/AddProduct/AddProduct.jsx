@@ -73,10 +73,6 @@ const AddProduct = () => {
           <input value={productDetails.old_price} onChange={changeHandler} type='number' name='old_price' placeholder='Enter product price' />
         </div>
         <div className="addproductitemfield">
-          <label>Description:</label>
-          <textarea placeholder='Enter product description'></textarea>
-        </div>
-        <div className="addproductitemfield">
           <label>Category:</label>
           <select value={productDetails.category} onChange={changeHandler} name='category'>
             <option value='women'>Women</option>

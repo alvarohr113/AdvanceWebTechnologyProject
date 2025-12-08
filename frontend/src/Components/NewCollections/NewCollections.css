@@ -2,37 +2,35 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 10px;
-    height: 90vh;
-    margin-bottom: 300px;
+    gap: 20px;
+    min-height: 90vh; /* Use min-height instead of fixed height */
+    margin-bottom: 100px; /* Reduced margin */
+    padding: 0 50px;
 }
 
 .new-collections h1{
-    color:black;
-    font-size: medium;
-    font-weight: 600;
-    margin-top: 40px;
+    color: var(--text-main);
+    font-size: 36px; /* Larger title */
+    font-weight: 700;
+    margin-top: 50px;
+    text-transform: uppercase;
 }
 
 .new-collections hr{
-    width: 200px;
-    height: 6px;
+    width: 150px;
+    height: 4px;
     border-radius: 10px;
-    background: black;
-}
-
-.collections{
-    margin-top: 50px;
-    display: flex;
-    gap: 30px;
+    background: var(--text-main);
+    border: none;
 }
 
 .collections{
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-columns: repeat(4, 1fr); /* Explicit 4 columns */
     margin-top: 50px;
     gap: 30px;
-
+    width: 100%;
+    max-width: 1280px; /* Limit max width */
 }
 
 @media(max-width:1280px){

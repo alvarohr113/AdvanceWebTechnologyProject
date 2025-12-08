@@ -22,7 +22,7 @@ const ProductDisplay = (props) => {
             </div>
 
         </div>
-        <div className="productdisplay-rigth">
+        <div className="productdisplay-right">
             <h1>{product.name}</h1>
             <div className="productdisplay-right-star">
             <img src={start_icon} alt="" />
@@ -33,9 +33,8 @@ const ProductDisplay = (props) => {
             <p>(23)</p>
             </div>
             <div className="productdisplay-right-prices">
-                <div className="productdisplay-right-price-new">
-                    ${product.new_price}
-                </div>
+                <div className="productdisplay-right-price-old">${product.old_price}</div>
+                <div className="productdisplay-right-price-new">${product.new_price}</div>
             </div>
             <div className="productdisplay-description">
             Hemos diseñado esta chaqueta de fútbol ESSENTIAL 

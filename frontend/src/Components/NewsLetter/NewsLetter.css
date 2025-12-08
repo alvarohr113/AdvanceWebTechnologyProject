@@ -1,25 +1,26 @@
 .newsletter{
-    width: 65%;
+    width: 80%;
     height: 40vh;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    margin: auto;
+    margin: 0 auto 100px auto;
     padding: 0px 140px;
-    margin-bottom: 150px;
-    background: white;
+    background: linear-gradient(180deg, #f0f9ff 0%, #e0f2fe 100%); /* Very Light Blue Gradient */
     gap: 30px;
+    border-radius: 20px;
 }
 .newsletter h1{
-    color: gray;
-    font-size: 55px;
-    font-weight: 600;
+    color: var(--text-main);
+    font-size: 40px;
+    font-weight: 700;
+    text-align: center;
 }
 
 .newsletter p{
-    color: gray;
-    font-size: 20px;
+    color: var(--text-secondary);
+    font-size: 18px;
 }
 
 .newsletter div{
@@ -27,27 +28,37 @@
     align-items: center;
     justify-content: space-between;
     background: white;
-    width: 730px;
-    height: 70px;
-    border-radius: 80px;
-    border: 1px solid black;
+    width: 100%;
+    max-width: 600px;
+    height: 60px;
+    border-radius: 30px;
+    border: 1px solid #e2e8f0;
+    padding-right: 5px; /* Space for button */
 }
 
 .newsletter input{
-    width: 500px;
+    flex: 1;
     margin-left: 30px;
     border: none;
     outline: none;
-    color: gray;
-    font-family: Open Sans;
+    color: var(--text-main);
+    font-family: 'Poppins', sans-serif;
     font-size: 16px;
+    background: transparent;
 }
 
 .newsletter div button{
-    width: 210px;
-    height: 70px;
-    border-radius: 80px;
-    background: black;
+    width: 160px;
+    height: 50px;
+    border-radius: 25px;
+    background: var(--text-main);
     color: white;
+    font-size: 16px;
     cursor: pointer;
+    border: none;
+    transition: background 0.3s ease;
+}
+
+.newsletter div button:hover{
+    background: var(--secondary-color);
 }

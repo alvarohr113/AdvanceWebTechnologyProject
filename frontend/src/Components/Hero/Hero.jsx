@@ -8,7 +8,7 @@ const Hero = () => {
         <div className="hero-left">
             <h2>NEW ARRIVALS</h2>
             <div>
-                <div className="hand-hand-icon">
+                <div className="hero-hand-icon">
                     <p>new</p>
                 </div>
                 <p>collections</p>

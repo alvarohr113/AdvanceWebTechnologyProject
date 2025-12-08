@@ -65,7 +65,7 @@ const LoginSignup = () => {
   return (
     <div className='loginSignup'>
       <div className="loginsignup-container">
-        <h1>{state}</h1>
+        <h1>{state === "login" ? "Login" : "Sign Up"}</h1>
         <div className="loginsignup-fields">
           {state==="signup"?<input name='username' value={formData.username} onChange={changeHandler} type="text" placeholder='Your name' />:<></>}
           {state==="signup"?<input name='address' value={formData.address} onChange={changeHandler} type="text" placeholder='Address' />:<></>}

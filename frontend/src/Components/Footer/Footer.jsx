@@ -17,7 +17,7 @@ const Footer = () => {
             <li>About</li>
             <li>Contact</li>
         </ul>
-        <div className="footer-socila-icon">
+        <div className="footer-social-icon">
             <div className="footer-icons-container">
                 <img src={instagram_icon} alt=""/>
             </div>
